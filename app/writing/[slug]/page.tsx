@@ -48,13 +48,31 @@ export default async function WritingPage({
       <header className="space-y-2">
         <h1 className="text-2xl">{doc.title}</h1>
         <p className="font-mono text-xs text-muted">
+          {doc.draft && "draft · "}
           {doc.date}
           {doc.date && ` · `}
           {doc.readingMinutes} min read
         </p>
       </header>
       <div className="prose">
-        <Markdown remarkPlugins={[remarkGfm]}>{doc.content}</Markdown>
+        <Markdown
+          remarkPlugins={[remarkGfm]}
+          components={{
+            img({ src, alt, title }) {
+              if (typeof src === "string" && src.endsWith(".mp4")) {
+                const base = src.slice(0, -4);
+                return (
+                  <video controls playsInline preload="none" aria-label={alt} poster={base + ".webp"}>
+                    <source src={src} type="video/mp4" />
+                    <track kind="captions" srcLang="en" label="English" src={base + ".vtt"} />
+                    <a href={src}>{alt}</a>
+                  </video>
+                );
+              }
+              return <img src={src} alt={alt ?? ""} title={title} loading="lazy" />;
+            },
+          }}
+        >{doc.content}</Markdown>
       </div>
     </article>
   );

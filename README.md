@@ -46,7 +46,13 @@ Frontmatter fields:
 | `screenshots` | work | project images with `src`, `alt`, `width`, `height`, `caption`, and optional Markdown `credit`; assets live in `public/work/` |
 | `video` | work | optional MP4 with `src`, `poster`, `width`, `height`, and `caption`; uses native controls, no autoplay, and `preload="none"` |
 
-Adding a piece is just dropping a new `.md` file in the right folder.
+Set `draft: true` to preview a piece in development. Production excludes the draft and its writing media.
+
+Writing supports Markdown footnotes (`[^source]` with a matching `[^source]: …` definition).
+Put article media in `content/writing/<slug>/media/`. Embed a still or clip with
+`![description](<slug>/media/filename.webp)` or `![description](<slug>/media/filename.mp4)`,
+replacing `<slug>` with the article filename without its extension. For each clip, add a WebP
+poster and an English WebVTT caption file with the same base name.
 
 ## Themes
 
