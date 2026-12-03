@@ -1,22 +1,18 @@
 ---
 title: "Who Gets to Speak as Elizabeth Holmes?"
 date: 2026-12-03
-summary: "Elizabeth Holmes agreed to a scan for her family. What did she authorize when her partner began posting in her name and showed a digital likeness he wanted strangers to use?"
+summary: "Holmes put her initials to a rule about who could post in her name. Did she ever give the same permission for the woman on Evans’s phone?"
 ---
 
-*Spoilers for You Can See Everything.*
+At the scanning studio in *You Can See Everything*, Holmes says she wants to make sure “we use it in the right way.” On Evans’s phone an hour later, the proposed audience has grown from two children who might like to hear their mother read to anybody who wants to make a video with her face. Fielder asks what he wants to do with the likeness, then checks that Evans really does mean the public. Evans confirms it. When did Holmes get asked?[^studio][^phone]
 
-In the weeks before Elizabeth Holmes went to prison for defrauding investors in Theranos, the blood-testing company she founded, her partner had an idea for their two young children. Billy Evans wanted them to be able to see their mother read a book or sing while she was away. Holmes sat for a three-dimensional scan of her face and body. Nathan Fielder and Lance Oppenheim filmed the session for their documentary, *You Can See Everything*.[^studio]
-
-Later, Evans shows Fielder a video on his phone. A woman who looks and sounds like Holmes introduces herself as Liz. Evans says he’d like strangers to be able to make videos with her, too. By then he’s also writing some of the posts that appear under Holmes’s name on X. She trusted him to speak for her in public. Did they agree on how far that permission went?
-
-At the studio, Holmes gets to answer for herself. The technician explains how the cameras will capture her expressions so they can be animated later. He mentions a hologram, a game, a video. Then he asks if anyone has questions. Holmes tells him what happened the last time people persuaded her to pose for pictures.[^studio]
+The closest thing I could find to an answer in her own words is about the posts, of all things. A statement signed with her initials names Evans as someone she trusts to manage her X account. It even tells readers how to tell her words from his in future. I went back to the scan wondering whether she’d drawn a similar line there. Listen to what she says just before the technician counts to three.[^signature]
 
 ![Holmes explains her concern about how the scan will be used, just before the technician starts counting.](/writing/who-gets-to-speak-as-elizabeth-holmes/media/the-scan.mp4 "/images/writing/who-gets-to-speak-as-elizabeth-holmes/the-scan.jpg")
 
 *You Can See Everything, directed by Nathan Fielder and Lance Oppenheim (A24, 2026), 1:10:32–1:10:44. Holmes has just described being urged to do publicity for Theranos.*
 
-Holmes wants to make sure they use it “in the right way.” I hear the *we* in that sentence as a vote of confidence in Evans. He’s there with her. She’s listened to what he wants to make, she’s raised her concern to the people who can do something about it, and she stays for the pictures. A few moments later the technician suggests a pose with Holmes texting. Evans passes on that one and asks for a smile. He knows which pictures he wants to take home. I’m still trying to work out which uses Holmes thought she’d agreed to.
+What gives the family explanation weight is that Holmes stays for the pictures after she’s said this. She’s heard Evans suggest reading or singing to the children. She’s also heard the technician mention games and holograms. Her hesitation comes when he invites questions about what they’re about to do. A few moments later the technician suggests a pose with Holmes texting. Evans passes on that one and asks for a smile. He knows which pictures he wants to take home. I’m still trying to work out which uses Holmes thought she’d agreed to.
 
 Evans has supplied an example of what went wrong last time. He imitates the gesture in the famous *Forbes* portrait, the one where Holmes holds up a tiny vial. In his telling a photographer asked for the pose and now it follows her everywhere. Ethan Pines, who took the photograph in 2014, remembers asking for something to represent the technology. Theranos staff brought him containers of fake blood. He remembers no resistance from Holmes. *Forbes* photo director Robyn Selman counted the frames against the gray background. Holmes holds the vial in 52 of the 220.[^pines]
 
@@ -40,7 +36,7 @@ The dates keep changing their meaning. Holmes started at Bryan in May 2023. In M
 
 Once Holmes is in prison, getting a sentence from her to the internet requires at least two people. The federal prison messaging system lets approved correspondents exchange text with an incarcerated person. Holmes can send Evans some words. To put them on X, somebody on the outside has to do the posting. Jessica Mathews of *Fortune* tried to find out who was writing the account. She messaged it and got a question about her angle. She also sent a letter to Holmes in prison. She got no answer to that one.[^prison]
 
-Evans offers a fairly detailed answer over dinner with Fielder and Amanda Seyfried, who played Holmes in *The Dropout*. Sometimes he pastes a line Holmes has sent him expressly to publish. Sometimes he takes something from a message she wrote to him and puts it up because, he says, she trusts him. Sometimes he writes the post himself. He estimates that about 80 percent is hers. Even if his estimate is exact, where would you count a sentence she wrote to the person she loves and he decided the rest of us should read? He could give her credit for every syllable. She still wouldn’t have picked the audience.[^posts]
+Over dinner, Evans describes three ways a post can end up under Holmes’s name. Sometimes he pastes a line Holmes has sent him expressly to publish. Sometimes he takes something from a message she wrote to him and puts it up because, he says, she trusts him. Sometimes he writes the post himself. He estimates that about 80 percent is hers. Even if his estimate is exact, where would you count a sentence she wrote to the person she loves and he decided the rest of us should read? He could give her credit for every syllable. She still wouldn’t have picked the audience.[^posts]
 
 Someone on X posted a picture of bad weed and asked what it was called where everybody came from. The account bearing the name of a federal prisoner replied with a crack about a longer sentence and a trip to solitary. Evans has his phone out at dinner. Listen to the difference between his first answer about who wrote the joke and his second.[^posts]
 

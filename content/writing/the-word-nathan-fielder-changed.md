@@ -1,18 +1,14 @@
 ---
 title: "The Word Nathan Fielder Changed"
 date: 2026-12-03
-summary: "When Nathan Fielder re-creates his prison visit with Elizabeth Holmes, Amanda Seyfried hears an admission in a line he wrote from memory."
+summary: "Fielder remembers believing Holmes in prison. Seyfried hears an admission when she reads his script. What happens between the two takes?"
 ---
 
-*Spoilers for the ending of You Can See Everything.*
+Fielder gives Seyfried the word *it*. That’s easy to forget by the end of the prison scene in *You Can See Everything*. He’s telling her what he remembers Holmes saying about Billy’s deal. When Seyfried repeats the line back to him, she hears an admission. Fielder has just asked what Holmes knew about the profit share. To Seyfried, *it* means the money.[^visit]
 
-In 2023, Elizabeth Holmes was about to go to prison for defrauding investors in Theranos, the blood-testing company she founded. She and her partner, Billy Evans, let Nathan Fielder and Lance Oppenheim film them at home for a documentary, *You Can See Everything*. Evans negotiated a share of the film’s profits. Holmes told Fielder she had no financial interest in the project. One question stayed with him: had she known what Evans was asking for?[^verdict][^festival]
+Watch the pause before Fielder asks her to change the script. He remembers how Holmes struck him in prison. He hadn’t come away thinking she’d deceived him. Only after Seyfried tells him what she hears does he suggest that Holmes might have said *something*. By the time he asks for another take, he says he feels confident about the change.
 
-Fielder asked Holmes about the deal when he visited her in prison. Their conversation went unrecorded. To put it on screen, he wrote down the exchange as he remembered it and asked Amanda Seyfried, who had played Holmes in *The Dropout*, to read her part. In his script, Holmes says she knew Evans had been talking to the filmmakers about *it*. Seyfried stops there. They’ve just been talking about the money. To her ear, Holmes has admitted she knew about the deal.[^visit]
-
-That surprises Fielder. He remembers believing Holmes when he sat across from her. Perhaps, he tells Seyfried, the word Holmes used was *something*. Try the line both ways. Knowing your partner talked to the filmmakers about *something* leaves plenty of room for the price never to have come up. Knowing he talked to them about *it*, just after somebody has named the deal, is a much harder answer to explain.
-
-I believe Fielder remembers how he felt in that room. What interests me is the moment he asks an actress to change a word until the rest of us can feel it too.
+I believe him about the impression Holmes made on him. I’m less certain about the pronoun. What earns Fielder some trust here is a decision he and Oppenheim made much later, in the edit. They could have opened the scene with the revised reading. They let us hear who asked for the word.[^festival]
 
 ## What the machine could do
 
