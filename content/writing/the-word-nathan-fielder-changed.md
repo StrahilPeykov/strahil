@@ -1,28 +1,28 @@
 ---
 title: "The Word Nathan Fielder Changed"
 date: 2026-12-03
-summary: "Amanda Seyfried hears an admission in Elizabeth Holmes’s words. Nathan Fielder remembers it differently. They have to decide which version to film."
+summary: "When Nathan Fielder re-creates his prison visit with Elizabeth Holmes, Amanda Seyfried hears an admission in a line he wrote from memory."
 ---
 
 *Spoilers for the ending of You Can See Everything.*
 
-Nathan Fielder has a question for Elizabeth Holmes, and to ask it a second time he needs Amanda Seyfried. He has already visited Holmes in federal prison. No camera went in with him. Now Seyfried, who played Holmes in *The Dropout*, has a script and a chance to tell him what she thinks happened on his visit. She gets as far as the word “it.”[^visit]
+In 2023, Elizabeth Holmes was about to go to prison for defrauding investors in Theranos, the blood-testing company she founded. She and her partner, Billy Evans, let Nathan Fielder and Lance Oppenheim film them at home for a documentary, *You Can See Everything*. Evans negotiated a share of the film’s profits. Holmes told Fielder she had no financial interest in the project. One question stayed with him: had she known what Evans was asking for?[^verdict][^festival]
 
-The question concerns money. Billy Evans, Holmes’s partner, negotiated a share of the profits from the documentary Fielder and Lance Oppenheim were making about her. Fielder wants to know what Holmes knew. In his reconstruction of the visit, he asks her about the deal. He gives Seyfried the reply he remembers, in which Holmes knew Evans was talking to the filmmakers about *it*. Seyfried stops over the obvious antecedent. They’ve just been talking about money. Here, surely, is Holmes acknowledging that she knew.
+Fielder asked Holmes about the deal when he visited her in prison. Their conversation went unrecorded. To put it on screen, he wrote down the exchange as he remembered it and asked Amanda Seyfried, who had played Holmes in *The Dropout*, to read her part. In his script, Holmes says she knew Evans had been talking to the filmmakers about *it*. Seyfried stops there. They’ve just been talking about the money. To her ear, Holmes has admitted she knew about the deal.[^visit]
 
-Fielder sits with this for a while. On the day, he says, he didn’t have the feeling that Holmes was deceiving him. Maybe the word she used was “something.” That leaves room for a person to know a conversation is going on in the next room without knowing what’s on the table. By the time Seyfried delivers the line again, the script has changed.
+That surprises Fielder. He remembers believing Holmes when he sat across from her. Perhaps, he tells Seyfried, the word Holmes used was *something*. Try the line both ways. Knowing your partner talked to the filmmakers about *something* leaves plenty of room for the price never to have come up. Knowing he talked to them about *it*, just after somebody has named the deal, is a much harder answer to explain.
 
-I’m inclined to trust Fielder when he says he came away from the visit feeling that way. The part I have trouble with is how his feeling gets all the way into her sentence.
+I believe Fielder remembers how he felt in that room. What interests me is the moment he asks an actress to change a word until the rest of us can feel it too.
 
 ## What the machine could do
 
-In 2023, thirty-four days before Holmes reported to prison, the two directors came to film her at home in Southern California. Holmes had founded Theranos as a teenager. The company offered a vision of blood testing cheap and convenient enough to fit into a trip to Walgreens. A federal jury convicted her in 2022 of conspiring to defraud investors and of three individual acts of wire fraud against investors. It acquitted her on the patient charges that went to deliberation. At home she has two small children, an attentive partner, and a good reason to think the public has had enough time with the turtleneck and very little time with her. Evans offers the filmmakers access to family life on the theory that people who get to know her will judge her differently.[^verdict][^festival]
+At the family’s home in Southern California, Fielder had a luxury he would later miss in prison. He could play Holmes a recording and ask what she meant. The jury had convicted her on four investor counts and acquitted her on the patient charges it considered. The recording takes us back to a time when a reader deciding whether to invest and a patient deciding whether to get tested might have relied on the same magazine story.[^verdict][^tape]
 
-Fair enough. It also gives Fielder a rare opportunity to play Holmes a recording and ask what she meant. In May 2014, Roger Parloff was working on a *Fortune* cover story about her. On tape, he asks about a trade secret. Holmes explains that Theranos has patents to file. Having one device that can perform any test, she says, is a big deal. Years later Fielder plays that back to her. He thinks it goes straight to the fraud. He sounds almost relieved to have come up with a question that has an answer.[^tape]
+In May 2014, Roger Parloff was working on a *Fortune* cover story about her. On tape, he asks about a trade secret. Holmes explains that Theranos has patents to file. Having one device that can perform any test, she says, is a big deal. Years later Fielder plays that back to her. He thinks it goes straight to the fraud. He sounds almost relieved to have come up with a question that has an answer.[^tape]
 
 Holmes brings out components of the system. One small piece opens up in Fielder’s hand, and for a moment he’s asking who came up with that. Then she explains what an instrument can be made to do by putting the requisite chemistry in a cartridge and sending it instructions. He gets her to the qualification that matters. Each test still needs its own chemistry, developed and validated. You can design a printer to print any book. It makes a considerable difference to the customer whether you have the book.[^film-machine]
 
-![Fielder points into an opened white component in his hand.](the-word-nathan-fielder-changed/media/analyzer.webp)
+![Fielder points into an opened white component in his hand.](/images/writing/the-word-nathan-fielder-changed/analyzer.jpg)
 
 *Fielder inspecting a component, at 40:01 in Nathan Fielder and Lance Oppenheim’s You Can See Everything (2026).*
 
@@ -58,7 +58,7 @@ Her lawyers found a sharper objection after his trial. Balwani once sent her a m
 
 In a 2015 episode of *Nathan for You* called “Smokers Allowed,” Fielder finds a way to turn a night at a bar into a work of theatre. Eventually he is rehearsing actors to reproduce what happened in the bar. He asks one of them to look into his eyes and tell him she loves him. Her first attempt has a defect familiar to anybody who has had to say anything at an audition. The director doesn’t believe her.
 
-![Fielder asks the actor opposite him to repeat a declaration of love.](the-word-nathan-fielder-changed/media/again.mp4)
+![Fielder asks the actor opposite him to repeat a declaration of love.](/writing/the-word-nathan-fielder-changed/media/again.mp4 "/images/writing/the-word-nathan-fielder-changed/again.jpg")
 
 *Nathan for You, “Smokers Allowed” (Comedy Central, 2015), 11:07–11:20. Listen for the pauses between the takes.*
 
@@ -66,7 +66,7 @@ The two people in this clip have rather different jobs. The actress has to get a
 
 A decade later there’s a bowl on a table in front of Seyfried, and she’s about to say a kind thing to him. Before the cameras came to stay at the house, Fielder met Holmes and Evans. He says he made notes after that first meeting. Seyfried is working from a script drawn from the notes and his memory. Holmes, as he remembers it, asked whether he had children. When he said no, she told him he’d be good at being a dad.[^compliment]
 
-![Seyfried plays Holmes giving Fielder the compliment, then the conversation turns to how he received it.](the-word-nathan-fielder-changed/media/being-a-dad.mp4)
+![Seyfried plays Holmes giving Fielder the compliment, then the conversation turns to how he received it.](/writing/the-word-nathan-fielder-changed/media/being-a-dad.mp4 "/images/writing/the-word-nathan-fielder-changed/being-a-dad.jpg")
 
 *You Can See Everything, 1:49:37–1:49:52. Seyfried is playing Holmes. Fielder supplies his own response.*
 
@@ -74,7 +74,7 @@ Watch how little there is for an actress to do to make that land. Fielder asks w
 
 It would be easy to build a theory of Fielder’s love life out of that scene. He’s made better arguments against doing so than most of his critics have. Take the end of “Finding Frances.” Fielder meets Maci, an escort, while helping an elderly man named Bill track down a woman he loved decades earlier. The supposed business of the episode takes Fielder and Bill to Arkansas. Maci is someone Fielder has been paying to see in the hours around that search. Here they are late in the episode with some time together, and the cameras are making things awkward. He offers to turn them off. Maci laughs, asks if they could, and wonders if it might defeat the purpose. When he asks which purpose, she reminds him he’s filming something.[^frances]
 
-![Maci outdoors during her exchange with Fielder about switching off the cameras.](the-word-nathan-fielder-changed/media/filming-something.webp)
+![Maci outdoors during her exchange with Fielder about switching off the cameras.](/images/writing/the-word-nathan-fielder-changed/filming-something.jpg)
 
 *Maci in “Finding Frances,” Nathan for You (Comedy Central, 2017), 1:22:31. Her question comes just after Fielder offers to stop filming.*
 
@@ -120,7 +120,7 @@ By the time he tells Seyfried what he asked, he has given *it* an antecedent him
 
 Fielder has a good objection available to him there. What he actually does is more interesting. He works backwards from how he took it at the time. The admission Seyfried hears comes as news to him. He wonders if Holmes actually used a less specific word. There’s a pause. His confidence grows. Then a change that began as a possibility becomes an instruction he can give to an actress.
 
-![Fielder requests the wording change and Seyfried delivers the revised line in the prison reconstruction.](the-word-nathan-fielder-changed/media/second-take.mp4)
+![Fielder requests the wording change and Seyfried delivers the revised line in the prison reconstruction.](/writing/the-word-nathan-fielder-changed/media/second-take.mp4 "/images/writing/the-word-nathan-fielder-changed/second-take.jpg")
 
 *You Can See Everything, 2:39:41–2:40:00. The pause between the direction and the new reading is part of the excerpt.*
 

@@ -57,19 +57,25 @@ export default async function WritingPage({
       <div className="prose">
         <Markdown
           remarkPlugins={[remarkGfm]}
+          remarkRehypeOptions={{
+            footnoteLabel: "References",
+            footnoteLabelProperties: { className: [] },
+            footnoteBackContent: (_note, mention) => mention === 1 ? "Back to text" : `Mention ${mention}`,
+          }}
           components={{
             img({ src, alt, title }) {
               if (typeof src === "string" && src.endsWith(".mp4")) {
                 const base = src.slice(0, -4);
+                const poster = title?.startsWith("/") ? title : base + ".webp";
                 return (
-                  <video controls playsInline preload="none" aria-label={alt} poster={base + ".webp"}>
+                  <video controls playsInline preload="none" aria-label={alt} poster={poster}>
                     <source src={src} type="video/mp4" />
                     <track kind="captions" srcLang="en" label="English" src={base + ".vtt"} />
                     <a href={src}>{alt}</a>
                   </video>
                 );
               }
-              return <img src={src} alt={alt ?? ""} title={title} loading="lazy" />;
+              return <img src={src} alt={alt ?? ""} title={title} decoding="async" />;
             },
           }}
         >{doc.content}</Markdown>

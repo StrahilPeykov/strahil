@@ -54,6 +54,10 @@ Put article media in `content/writing/<slug>/media/`. Embed a still or clip with
 replacing `<slug>` with the article filename without its extension. For each clip, add a WebP
 poster and an English WebVTT caption file with the same base name.
 
+For published stills and posters, place JPEGs in `public/images/writing/<slug>/`.
+Use their root-relative URLs for stills. To use a static poster, put its URL in the clip's
+Markdown title: `![description](/writing/<slug>/media/clip.mp4 "/images/writing/<slug>/clip.jpg")`.
+
 ## Themes
 
 The whole look comes from one set of CSS variables

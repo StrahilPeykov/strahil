@@ -1,20 +1,22 @@
 ---
 title: "Who Gets to Speak as Elizabeth Holmes?"
 date: 2026-12-03
-summary: "Holmes sat for the scan. Billy Evans wrote the punch line. On his phone, a woman who looks like her introduces herself in Palo Alto. Who agreed to which part?"
+summary: "Elizabeth Holmes agreed to a scan for her family. What did she authorize when her partner began posting in her name and showed a digital likeness he wanted strangers to use?"
 ---
 
 *Spoilers for You Can See Everything.*
 
-The technician has a suggestion. They already have Elizabeth Holmes holding a phone. Could they get one of her texting? Billy Evans says he doesn’t think they need texting. The technician drops it. A few seconds later Evans asks for a smile.[^studio]
+In the weeks before Elizabeth Holmes went to prison for defrauding investors in Theranos, the blood-testing company she founded, her partner had an idea for their two young children. Billy Evans wanted them to be able to see their mother read a book or sing while she was away. Holmes sat for a three-dimensional scan of her face and body. Nathan Fielder and Lance Oppenheim filmed the session for their documentary, *You Can See Everything*.[^studio]
 
-It’s a small decision in a room built to give them almost unlimited choices later. There are 220 cameras for the body and another 70 for the head. They’ll photograph Holmes with her hair back, mark her face, and capture enough expressions to animate her. The technician mentions a hologram, a game, a video. Holmes is about to go to federal prison for defrauding investors in Theranos, the blood-testing company she founded. Evans, her partner, wants their children to be able to see their mother reading them a book or singing while she’s away. The book is his example. Listen to what she asks for.[^studio]
+Later, Evans shows Fielder a video on his phone. A woman who looks and sounds like Holmes introduces herself as Liz. Evans says he’d like strangers to be able to make videos with her, too. By then he’s also writing some of the posts that appear under Holmes’s name on X. She trusted him to speak for her in public. Did they agree on how far that permission went?
 
-![Holmes explains her concern about how the scan will be used, just before the technician starts counting.](who-gets-to-speak-as-elizabeth-holmes/media/the-scan.mp4)
+At the studio, Holmes gets to answer for herself. The technician explains how the cameras will capture her expressions so they can be animated later. He mentions a hologram, a game, a video. Then he asks if anyone has questions. Holmes tells him what happened the last time people persuaded her to pose for pictures.[^studio]
+
+![Holmes explains her concern about how the scan will be used, just before the technician starts counting.](/writing/who-gets-to-speak-as-elizabeth-holmes/media/the-scan.mp4 "/images/writing/who-gets-to-speak-as-elizabeth-holmes/the-scan.jpg")
 
 *You Can See Everything, directed by Nathan Fielder and Lance Oppenheim (A24, 2026), 1:10:32–1:10:44. Holmes has just described being urged to do publicity for Theranos.*
 
-She wants to make sure they use it “in the right way.” I hear the *we* in that sentence as a vote of confidence in Evans. He’s there with her. She’s listened to what he wants to make, she’s raised her concern to the people who can do something about it, and she stays for the pictures. I also hear an unfinished conversation. Imagine being the technician and trying to write down which uses of the resulting files she’s just approved.
+Holmes wants to make sure they use it “in the right way.” I hear the *we* in that sentence as a vote of confidence in Evans. He’s there with her. She’s listened to what he wants to make, she’s raised her concern to the people who can do something about it, and she stays for the pictures. A few moments later the technician suggests a pose with Holmes texting. Evans passes on that one and asks for a smile. He knows which pictures he wants to take home. I’m still trying to work out which uses Holmes thought she’d agreed to.
 
 Evans has supplied an example of what went wrong last time. He imitates the gesture in the famous *Forbes* portrait, the one where Holmes holds up a tiny vial. In his telling a photographer asked for the pose and now it follows her everywhere. Ethan Pines, who took the photograph in 2014, remembers asking for something to represent the technology. Theranos staff brought him containers of fake blood. He remembers no resistance from Holmes. *Forbes* photo director Robyn Selman counted the frames against the gray background. Holmes holds the vial in 52 of the 220.[^pines]
 
@@ -42,7 +44,7 @@ Evans offers a fairly detailed answer over dinner with Fielder and Amanda Seyfri
 
 Someone on X posted a picture of bad weed and asked what it was called where everybody came from. The account bearing the name of a federal prisoner replied with a crack about a longer sentence and a trip to solitary. Evans has his phone out at dinner. Listen to the difference between his first answer about who wrote the joke and his second.[^posts]
 
-![Evans reads the prison joke from Holmes’s account and identifies which part he wrote.](who-gets-to-speak-as-elizabeth-holmes/media/the-reply.mp4)
+![Evans reads the prison joke from Holmes’s account and identifies which part he wrote.](/writing/who-gets-to-speak-as-elizabeth-holmes/media/the-reply.mp4 "/images/writing/who-gets-to-speak-as-elizabeth-holmes/the-reply.jpg")
 
 *You Can See Everything, 2:07:49–2:08:12. Evans first claims the reply, then specifies the second part.*
 
@@ -72,7 +74,7 @@ One institution drew a firm boundary around a future she might choose. Federal h
 
 There’s a shot in the middle of the film that made me take Evans’s explanation for the scan seriously. A tall screen stands at the dining table. There’s Holmes on it, talking about a story involving a woman who picked blueberries. For a moment the strangeness is mostly one of furniture. Where do you put a screen that size if you want somebody to be at dinner? Up against the table, apparently, in front of the stairs.[^table]
 
-![Evans at the dining table, with an upright screen showing Holmes at the far end.](who-gets-to-speak-as-elizabeth-holmes/media/the-table.webp)
+![Evans at the dining table, with an upright screen showing Holmes at the far end.](/images/writing/who-gets-to-speak-as-elizabeth-holmes/the-table.jpg)
 
 *You Can See Everything, 1:32:12. The film shows the display in the house. The voice accompanying this shot refers to a story and a shared design.*
 
@@ -80,7 +82,7 @@ Whatever else he had in mind, Evans got a version of her into that room. Earlier
 
 On the phone she’s outdoors. She begins to introduce herself as Liz. If you pause on her face, there’s small type below it describing someone walking down the street in Palo Alto, selfie view. There’s a button marked *Post*. Fielder asks what Evans wants people to be able to do with this.[^phone]
 
-![On Evans’s phone a likeness introduces herself as Liz. Fielder asks who should be able to use it.](who-gets-to-speak-as-elizabeth-holmes/media/the-phone.mp4)
+![On Evans’s phone a likeness introduces herself as Liz. Fielder asks who should be able to use it.](/writing/who-gets-to-speak-as-elizabeth-holmes/media/the-phone.mp4 "/images/writing/who-gets-to-speak-as-elizabeth-holmes/the-phone.jpg")
 
 *You Can See Everything, 2:14:06–2:14:25. Fielder asks a second time to make sure Evans means the public. Evans explains why he does.*
 
