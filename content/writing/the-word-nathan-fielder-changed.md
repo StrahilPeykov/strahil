@@ -1,20 +1,24 @@
 ---
 title: "The Word Nathan Fielder Changed"
 date: 2026-12-03
-summary: "Fielder remembers believing Holmes in prison. Seyfried hears an admission when she reads his script. What happens between the two takes?"
+summary: "Elizabeth Holmes’s partner negotiated a share of the documentary’s profits. When Nathan Fielder re-creates his prison visit with Holmes, one word changes how much she seems to have known."
 ---
 
-Fielder gives Seyfried the word *it*. That’s easy to forget by the end of the prison scene in *You Can See Everything*. He’s telling her what he remembers Holmes saying about Billy’s deal. When Seyfried repeats the line back to him, she hears an admission. Fielder has just asked what Holmes knew about the profit share. To Seyfried, *it* means the money.[^visit]
+When Nathan Fielder visited Elizabeth Holmes in prison, he wanted to ask her about the money behind the documentary he was making about her. Her partner, Billy Evans, had negotiated a share of the film’s profits. Holmes had told Fielder on camera that she had no financial stake in the film. How much did she know about Evans’s deal when she said that?
 
-Watch the pause before Fielder asks her to change the script. He remembers how Holmes struck him in prison. He hadn’t come away thinking she’d deceived him. Only after Seyfried tells him what she hears does he suggest that Holmes might have said *something*. By the time he asks for another take, he says he feels confident about the change.
+There’s no recording of the prison visit. Near the end of *You Can See Everything*, Fielder reconstructs it with Amanda Seyfried playing Holmes. He tells Seyfried how he remembers Holmes answering him. “Well, I knew he was talking to you about it.” Seyfried hears *it* as a reference to the money. In her reading, Holmes knew what Evans was negotiating. Fielder remembers leaving the prison with a different impression. In the clip below, he asks Seyfried to change the last word.[^visit]
 
-What bothers me about *something* is how well it fits what Fielder remembers feeling. He has spent much of the film asking Holmes to account for the distance between what she said and what somebody heard. In prison he’s the one whose ear we have to trust.[^festival]
+![Fielder requests the wording change and Seyfried delivers the revised line in the prison reconstruction.](/writing/the-word-nathan-fielder-changed/media/second-take.mp4 "/images/writing/the-word-nathan-fielder-changed/second-take.jpg")
+
+*You Can See Everything, directed by Nathan Fielder and Lance Oppenheim (A24, 2026), 2:39:41–2:40:00. Fielder asks for another take. Seyfried delivers the revised line.*
+
+With *something* at the end of the sentence, Holmes could have known that Evans and the filmmakers were talking without knowing what they were talking about. What catches me is when Fielder makes the change. He’s just heard Seyfried draw a conclusion he never drew when he was sitting across from Holmes. Is that a reason to reconsider what Holmes meant, or a reason to change what he remembers her saying?[^festival]
 
 ## What the machine could do
 
-On the Parloff tape, Holmes can hear exactly what she said. So can Fielder. There’s even a record of what Parloff understood by it, because he went ahead and published a cover story. I’d have liked all three things for the prison visit.[^tape]
+Earlier in the film, Fielder can put a question like that to Holmes herself. He plays her a recording of an interview she gave Roger Parloff for *Fortune*. We can hear her original words, read what Parloff took them to mean and listen to Holmes explain them years later. I’d have liked all three things for the prison visit.[^tape]
 
-In May 2014, Roger Parloff was reporting his *Fortune* cover story. He asks about a trade secret. Holmes talks about patents she has yet to file and the significance of having one device that can perform any test. Listen to her tense. She makes it sound like a capability Theranos possesses while she’s talking to him.[^tape]
+In the May 2014 interview, Parloff asks about a trade secret. Holmes talks about patents she has yet to file and the significance of having one device that can perform any test. She uses the present tense. She makes it sound like a capability Theranos possesses while she’s talking to him.[^tape]
 
 Years later, with a component of the system open in his hand, Fielder gets interested enough to ask who designed it. It takes him a little longer to get Holmes to the missing qualification. An instrument can run a particular test once someone has developed the chemistry for its cartridge and validated the result. How many of those cartridges did Theranos have when Parloff called?[^film-machine]
 
@@ -116,11 +120,7 @@ That little clock does a remarkable amount of work for the dialogue that follows
 
 By the time he tells Seyfried what he asked, he has given *it* an antecedent himself. He asked Holmes about the details of the deal Evans made. She could reasonably have picked up his wording even if all she’d known at the time was that Evans had some business with the filmmakers. Seyfried hears someone caught admitting prior knowledge. That is a plausible reading. It requires a further step to conclude, as she does, that Holmes knew money was about to be discussed when she left the negotiating room. Holmes could have learned about the deal after she left the room and answered Fielder in exactly the same words.[^visit]
 
-He might have made that objection to Seyfried and kept the line. Instead he takes the fact that the sentence sounds different to her as a reason to reconsider which word he heard. Listen for the point at which the uncertainty becomes a direction.
-
-![Fielder requests the wording change and Seyfried delivers the revised line in the prison reconstruction.](/writing/the-word-nathan-fielder-changed/media/second-take.mp4 "/images/writing/the-word-nathan-fielder-changed/second-take.jpg")
-
-*You Can See Everything, 2:39:41–2:40:00. The pause between the direction and the new reading is part of the excerpt.*
+He might have made that objection to Seyfried and kept the line. Instead he takes the fact that the sentence sounds different to her as a reason to reconsider which word he heard. By the time he asks her for another take, he says he feels confident about the change.
 
 For a moment Seyfried has Parloff’s old seat. She gets to say what the words sounded like to someone hearing them for the first time. Parloff left a tape behind. Whatever Holmes or Fielder subsequently made of the machine, the next listener could still hear Holmes describe its capabilities in the present tense. Fielder is the only person in the rehearsal who heard Holmes that day. He can also change what she says next.
 
