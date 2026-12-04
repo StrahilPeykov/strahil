@@ -16,7 +16,7 @@ With *something* at the end of the sentence, Holmes could have known that Evans 
 
 ## What the machine could do
 
-Earlier in the film, Fielder can put a question like that to Holmes herself. He plays her a recording of an interview she gave Roger Parloff for *Fortune*. We can hear her original words, read what Parloff took them to mean and listen to Holmes explain them years later. I’d have liked all three things for the prison visit.[^tape]
+Before we come back to Seyfried’s second take, consider the interview Holmes gave Roger Parloff for *Fortune*. Fielder has the tape. He can play Holmes her own words and ask what she meant by them. We even know what Parloff understood at the time, because he put it in his cover story.[^tape]
 
 In the May 2014 interview, Parloff asks about a trade secret. Holmes talks about patents she has yet to file and the significance of having one device that can perform any test. She uses the present tense. She makes it sound like a capability Theranos possesses while she’s talking to him.[^tape]
 
