@@ -24,9 +24,11 @@ Parloff wants to know why Holmes is wary of the word *device*. He offers to take
 
 *Roger Parloff interviewing Elizabeth Holmes, May 12, 2014. This excerpt runs from 0:05 to 0:41 of [the recording played at trial, exhibit 5473D2](https://files.cand.uscourts.gov/files/18-CR-258%20USA%20v.%20Holmes/Trial%20Exh.%205473D2/Trial%20Exh.%205473D2.m4a).*
 
-Holmes says they’re still filing patents. Then she says, “The fact that we have a single device that can perform any test is a big deal.” Listen to *we have*. If you were Parloff, would you take that to mean Theranos was still working on such a machine, or that it already had one?[^tape]
+![Fielder plays Parloff’s tape for Holmes, then asks what she meant when she said the device could run any test.](/writing/the-word-nathan-fielder-changed/media/what-holmes-meant-by-can.mp4 "/images/writing/the-word-nathan-fielder-changed/what-holmes-meant-by-can.jpg")
 
-Years later, with a component of the system open in his hand, Fielder gets interested enough to ask who designed it. It takes him a little longer to get Holmes to the missing qualification. Each test still needed its own recipe. Someone had to work out which chemicals to put in the cartridge that went into the machine, then check that it gave reliable results. How many tests had actually got that far when Parloff called?[^film-machine]
+*You Can See Everything, 37:44–37:50 and 41:58–42:23. Fielder plays the tape for Holmes. The title card marks the cut to her explanation later in the conversation.*
+
+On Parloff’s recording, the words that catch my ear are *we have*. To a reporter looking at a menu of blood tests, that sounds like a machine already doing the work. When Fielder plays the line back, the two of them spend several minutes on *can*. Holmes says the same machine could run another test once someone developed the chemistry for it. Each test still needed its own recipe, and someone had to check that it gave reliable results. How many tests had actually got that far when Parloff called?[^tape][^film-machine]
 
 ![Fielder points into an opened white component in his hand.](/images/writing/the-word-nathan-fielder-changed/analyzer.jpg)
 
