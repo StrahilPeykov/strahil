@@ -12,7 +12,7 @@ There’s no recording of the prison visit. Near the end of *You Can See Everyth
 
 *You Can See Everything, directed by Nathan Fielder and Lance Oppenheim (A24, 2026), 2:39:41–2:40:00. Fielder asks for another take. Seyfried delivers the revised line.*
 
-With *something* at the end of the sentence, Holmes could have known that Evans and the filmmakers were talking without knowing what they were talking about. What catches me is when Fielder makes the change. He’s just heard Seyfried draw a conclusion he never drew when he was sitting across from Holmes. Is that a reason to reconsider what Holmes meant, or a reason to change what he remembers her saying?[^festival]
+With *something* at the end of the sentence, Holmes could have known that Evans and the filmmakers were talking without knowing what they were talking about. Fielder says he recorded his recollection on his phone as soon as he left the visiting room. He has his own voice to go back to. He can’t replay hers. What puzzles me is why hearing Seyfried read the line makes him more confident that the last word in his script should change.[^visit][^festival]
 
 ## What the machine could do
 
