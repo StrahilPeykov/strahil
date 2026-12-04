@@ -18,7 +18,13 @@ With *something* at the end of the sentence, Holmes could have known that Evans 
 
 Before we come back to Seyfried’s second take, consider the interview Holmes gave Roger Parloff for *Fortune*. Fielder has the tape. He can play Holmes her own words and ask what she meant by them. We even know what Parloff understood at the time, because he put it in his cover story.[^tape]
 
-In the May 2014 interview, Parloff asks about a trade secret. Theranos was offering a long menu of blood tests from a small sample. He wanted to understand what made its machine different. Holmes talks about patents she has yet to file and the significance of having one device that can perform any test. She uses the present tense. A reader could reasonably think her blood-testing company, Theranos, already had that device working.[^tape]
+Parloff wants to know why Holmes is wary of the word *device*. He offers to take the exchange off the record and tries two explanations. Is she worried about how regulators would hear the word, or about giving away a trade secret? Here’s her answer.
+
+![Roger Parloff asks Elizabeth Holmes about the word “device” and trade secrets.](/writing/the-word-nathan-fielder-changed/media/parloff-single-device.mp3)
+
+*Roger Parloff interviewing Elizabeth Holmes, May 12, 2014. This excerpt runs from 0:05 to 0:41 of [the recording played at trial, exhibit 5473D2](https://files.cand.uscourts.gov/files/18-CR-258%20USA%20v.%20Holmes/Trial%20Exh.%205473D2/Trial%20Exh.%205473D2.m4a).*
+
+Holmes says they’re still filing patents. Then she says, “The fact that we have a single device that can perform any test is a big deal.” Listen to *we have*. If you were Parloff, would you take that to mean Theranos was still working on such a machine, or that it already had one?[^tape]
 
 Years later, with a component of the system open in his hand, Fielder gets interested enough to ask who designed it. It takes him a little longer to get Holmes to the missing qualification. Each test still needed its own recipe. Someone had to work out which chemicals to put in the cartridge that went into the machine, then check that it gave reliable results. How many tests had actually got that far when Parloff called?[^film-machine]
 

@@ -5,6 +5,7 @@ import { getDoc } from "@/lib/content";
 const types: Record<string, string> = {
   ".webp": "image/webp",
   ".mp4": "video/mp4",
+  ".mp3": "audio/mpeg",
   ".vtt": "text/vtt; charset=utf-8",
 };
 

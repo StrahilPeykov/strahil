@@ -64,6 +64,13 @@ export default async function WritingPage({
           }}
           components={{
             img({ src, alt, title }) {
+              if (typeof src === "string" && src.endsWith(".mp3")) {
+                return (
+                  <audio controls preload="metadata" src={src} aria-label={alt} className="w-full">
+                    <a href={src}>{alt}</a>
+                  </audio>
+                );
+              }
               if (typeof src === "string" && src.endsWith(".mp4")) {
                 const base = src.slice(0, -4);
                 const poster = title?.startsWith("/") ? title : base + ".webp";
